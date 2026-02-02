@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gestión de Productos</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<section class="sectionUser">
+
+  <h1>Gestión de Productos</h1>
+  <p>Agrega, elimina y sincroniza productos</p>
+  
+  <form id="formProducto">
+    <input id="nombre" type="text" placeholder="Nombre del producto">
+    <input id="precio" type="number" placeholder="Precio">
+    <button type="submit">Agregar</button>
+  </form>
+  
+  <button id="sync">Sincronizar con API</button>
+  
+  <ul id="listaProductos"></ul>
+  
+  <script type="module" src="/src/main.js"></script>
+</section>
+</body>
+</html>
